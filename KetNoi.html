@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Những Tấm Lòng Từ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+<body>
+      <script src="main.js"></script>
+        <div class="page-shell">
+            <header class="site-header">
+                        <div class="nav-shell">
+                <nav class="main-nav" aria-label="Điều hướng chính">
+                    <a class="active" href="./index.html">Trang Chủ</a>
+                    <a href="./TETVND.html">TETVNĐ</a>
+                    <a href="./HoatDong.html">Hoạt Động</a>
+                    <a href="./BanTin.html">Bản Tin</a>
+                    <a href="ThuVien.html">Thư Viện</a>
+                    <a href="./HanhTrinh.html">Hành Trình</a>
+                    <div class="dropdown">
+                        <a href="./DuAn.html">Dự Án<i class="fa-solid fa-chevron-down icon-sm"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">Quỹ nước sạch </a>
+                            <a href="#">Quỹ nuôi em</a>
+                            <a href="#">Quỹ xây nhà</a>
+                            <a href="#">Quỹ xây cầu</a>
+                            <a href="#">Quỹ ánh sáng</a>
+                        </div>
+                    </div>
+                    <a href="./KetNoi.html">Kết nối</a>
+                    <a href="./Blog.html">Blog</a>
+                    <div class="dropdown">
+                        <a href="./LienHe.html">Liên Hệ<i class="fa-solid fa-chevron-down icon-sm"></i></a>
+                        <div class="dropdown-content">
+                            <a href="./LienHe.html#dang-ky-thien-nguyen">Đăng kí tình nguyện viên</a>
+                            <a href="./LienHe.html#lien-he-tai-tro">Liên hệ tài trợ</a>
+                        </div>
+                    </div>
+                    <button class="search-button" type="button" aria-label="Tìm kiếm">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </nav>
+            </div>
+    </header>
+    <section class="ketnoi">
+        <div class="ketnoi-wrap">
+            <div class="ketnoi-heading">
+                <span class="ketnoi-kicker">Kết nối yêu thương</span>
+                <h1>Bản Đồ Thiện Nguyện</h1>
+                <p>Tra cứu nhanh khu vực cần hỗ trợ để kết nối tình nguyện viên, nhà tài trợ và những hành trình đang được triển khai.</p>
+            </div>
+
+            <div class="ketnoi-panel">
+                <div class="ketnoi-panel-title">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>Chọn khu vực</span>
+                </div>
+
+                <div class="ketnoi-grid">
+                    <div class="ketnoi-field">
+                        <label for="mien">Chọn miền</label>
+                        <select id="mien" name="mien">
+                            <option>Miền Nam</option>
+                            <option>Miền Trung</option>
+                            <option>Miền Bắc</option>
+                        </select>
+                    </div>
+
+                    <div class="ketnoi-field">
+                        <label for="tinh">Chọn tỉnh</label>
+                        <select id="tinh" name="tinh">
+                            <option>Cà Mau</option>
+                            <option>Kon Tum</option>
+                            <option>Gia Lai</option>
+                            <option>Quảng Nam</option>
+                        </select>
+                    </div>
+
+                    <div class="ketnoi-field ketnoi-field-full">
+                        <label for="huyen">Chọn huyện (ghi chú huyện cũ nếu có)</label>
+                        <select id="huyen" name="huyen">
+                            <option>Chọn huyện</option>
+                            <option>Đầm Dơi</option>
+                            <option>Trần Văn Thời</option>
+                            <option>Ngọc Hiển</option>
+                        </select>
+                    </div>
+
+                    <div class="ketnoi-field ketnoi-field-full">
+                        <label for="xa">Chọn xã (ghi chú xã cũ nếu có)</label>
+                        <select id="xa" name="xa">
+                            <option>Chọn xã</option>
+                            <option>Tân Thuận</option>
+                            <option>Tạ An Khương</option>
+                            <option>Nguyễn Huân</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="ketnoi-actions">
+                    <button class="ketnoi-button" type="button">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                        Xem thông tin thiện nguyện
+                    </button>
+                </div>
+            </div>
+
+            <div class="ketnoi-searchbox">
+                <label for="ketnoi-search">Tìm kiếm theo tên xã / huyện / tỉnh</label>
+                <div class="ketnoi-search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input id="ketnoi-search" type="text" placeholder="Nhập tên để tìm..." />
+                </div>
+            </div>
+
+            <div class="ketnoi-result">
+                <div class="ketnoi-result-head">
+                    <h3>Thông tin gợi ý</h3>
+                    <span>Ưu tiên khu vực đang cần hỗ trợ</span>
+                </div>
+
+                <div class="ketnoi-result-card">
+                    <div class="ketnoi-result-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div class="ketnoi-result-content">
+                        <h4>Vui lòng chọn đầy đủ thông tin</h4>
+                        <p>Sau khi chọn miền, tỉnh, huyện và xã, hệ thống sẽ hiển thị các điểm thiện nguyện, nhu cầu hỗ trợ và thông tin liên hệ phù hợp.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3 class="footer-logo">NHỮNG TẤM LÒNG TỪ</h3>
+                <p>Hành trình kết nối những trái tim nhân ái, mang yêu thương đến với những vùng cao và hoàn cảnh khó khăn.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>LIÊN HỆ</h3>
+          <p><i class="fa-solid fa-location-dot"></i> TP HCM</p>
+          <p><i class="fa-solid fa-phone"></i> 0937370386</p>
+          <p><i class="fa-solid fa-envelope"></i> TheGivingHeartGroup@gmail.com</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>KẾT NỐI VỚI CHÚNG TÔI</h3>
+                <div class="social-links">
+                    <a href="#" target="_blank" class="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" target="_blank" class="tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://zalo.me/SỐ_ĐIỆN_THOẠI" target="_blank" class="zalo">
+                        <img src="./images/logozl.png" alt="Zalo" style="width: 20px; vertical-align: middle;">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Nhung Tam Long Tu - Design by <strong>HoaSenDatViet</strong></p>
+        </div>
+    </footer>
+    </body>
+</html>
+
